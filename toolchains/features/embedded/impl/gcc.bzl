@@ -92,6 +92,7 @@ _SYS_SPEC_FEATURE = feature(
                         "-lc",
                         "-lstdc++",
                         "-lnosys",
+                        "-specs=nano.specs",
                     ],
                 ),
             ],

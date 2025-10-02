@@ -158,6 +158,7 @@ def _gcc_arm_none_toolchain_config_info_impl(ctx):
             common_features.opt,
             common_features.fastbuild,
             common_features.output_format,
+            common_features.generate_linkmap,
             embedded_features.exceptions,
             embedded_features.runtime_type_information,
             embedded_features.sys_spec,
